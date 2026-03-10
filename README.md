@@ -1,8 +1,8 @@
 ## Keyboard Name
-- butterfly
+- name
 
 ## Images
-![1772633373-6iY2RfpuBTC04MteyWFrGSKV](https://github.com/user-attachments/assets/bc156b28-da2c-4c86-9ea1-28a154250616)
+
 
 
 ## Status
@@ -10,9 +10,7 @@
 
 ## Features
 - Unique layout
-- Integrated keyboard design
-- Leather trackpad
-- Interchangeable outer covers
+
 
 ## Specifications
 
@@ -27,7 +25,7 @@
 
 
 ## Layout
-<img width="838" height="277" alt="keyboard-layout" src="https://github.com/user-attachments/assets/bac0d49f-a488-4f6d-8a8e-86f96c64609a" />
+
 
 
 ## Firmware
